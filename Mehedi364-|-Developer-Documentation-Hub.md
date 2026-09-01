@@ -1,0 +1,34 @@
+Welcome to the svgmehedi364 wiki!
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>🚀 SVG Mehedi 364 Wiki</h1><blockquote><p><strong>Developer Documentation · Project Roadmap · Technical Notes · Project Showcase</strong></p></blockquote><p>Welcome to the official <strong>svgmehedi364</strong> Wiki.</p><p>This Wiki documents my development work, projects, technical experiments, architecture decisions, roadmaps, and useful development notes.</p><hr><h2>👨‍💻 Developer</h2><p><strong>Md Mehedi Hasan</strong><br><strong>Developer identity:</strong> <code inline="">Mehedi364</code></p><p>I build practical web applications, developer tools, management systems, PWAs, and software projects using modern web technologies.</p><p>🔗 <strong>GitHub:</strong> <a href="https://github.com/Mehedii364">https://github.com/Mehedii364</a></p><p>🌐 <strong>Portfolio:</strong> <a href="https://mehedii364.github.io/svgmehedi364/">https://mehedii364.github.io/svgmehedi364/</a></p><hr><h1>📚 Wiki Navigation</h1>
+Section | Purpose
+-- | --
+🏠 Home | Overview of this Wiki
+🚀 Projects | Project documentation and features
+🗺️ Roadmap | Planned features and future projects
+🏗️ Architecture | Technical architecture and system design
+🛠️ Technology | Technologies and development stack
+📖 Documentation | Setup guides and technical notes
+🔌 APIs | API documentation and integration notes
+🗄️ Database | Database structures and data models
+🔐 Security | Security practices and considerations
+🧪 Experiments | Development experiments and prototypes
+📝 Changelog | Major project updates
+
+<hr><h1>🚀 Project Portfolio</h1><p>Some of the projects documented in this Wiki include:</p><h3>📡 Wafa WiFi Zone</h3><p>Network and WiFi management platform.</p><h3>🧮 Hisab Tracker</h3><p>A finance and calculation platform designed for practical financial management.</p><h3>🇧🇩 ONEBD</h3><p>A Bangladesh-focused information and utility platform.</p><h3>🆘 SAFEPEOPLE</h3><p>A disaster response and emergency coordination platform concept.</p><h3>📍 Wafa Speed Tracker</h3><p>GPS-based speed tracking and road information application.</p><h3>🩸 Blood Donor Bangladesh</h3><p>Blood donor discovery and management platform concept.</p><h3>📄 Wafa PDF Studio</h3><p>PDF-focused Android application concept.</p><h3>💉 Wafa Tika Care</h3><p>Vaccination tracking and reminder system.</p><hr><h1>🗺️ Development Roadmap</h1><h3>Phase 1 · Foundation</h3><ul class="contains-task-list"><li class="task-list-item"><p><input type="checkbox" checked="" disabled=""> GitHub repository setup</p></li><li class="task-list-item"><p><input type="checkbox" checked="" disabled=""> Developer portfolio</p></li><li class="task-list-item"><p><input type="checkbox" checked="" disabled=""> Project documentation</p></li><li class="task-list-item"><p><input type="checkbox" checked="" disabled=""> GitHub Pages deployment</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Expand Wiki documentation</p></li></ul><h3>Phase 2 · Projects</h3><ul class="contains-task-list"><li class="task-list-item"><p><input type="checkbox" disabled=""> Improve existing projects</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Add detailed project documentation</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Publish technical architecture</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Add installation guides</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Add API documentation</p></li></ul><h3>Phase 3 · Advanced Development</h3><ul class="contains-task-list"><li class="task-list-item"><p><input type="checkbox" disabled=""> Build larger full-stack applications</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Improve backend architecture</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Expand PWA projects</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Develop Android applications</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Build reusable developer tools</p></li></ul><hr><h1>🧰 Core Technology Stack</h1><p><strong>Frontend</strong></p><p><code inline="">HTML</code> · <code inline="">CSS</code> · <code inline="">JavaScript</code></p><p><strong>Backend</strong></p><p><code inline="">PHP</code> · <code inline="">MySQL</code></p><p><strong>Application</strong></p><p><code inline="">PWA</code> · <code inline="">Android</code></p><p><strong>Development</strong></p><p><code inline="">Git</code> · <code inline="">GitHub</code> · <code inline="">VS Code</code> · <code inline="">Android Studio</code></p><hr><h1>🏗️ Development Philosophy</h1><p>My projects generally follow these principles:</p><ul><li><p>Keep applications practical</p></li><li><p>Prefer simple and maintainable architecture</p></li><li><p>Build mobile-friendly interfaces</p></li><li><p>Use lightweight technologies where appropriate</p></li><li><p>Keep databases structured and scalable</p></li><li><p>Document important technical decisions</p></li><li><p>Test features before deployment</p></li><li><p>Improve projects iteratively</p></li></ul><hr><h1>🔐 Security</h1><p>Security is considered throughout development.</p><p>Important areas include:</p><ul><li><p>Authentication</p></li><li><p>Authorization</p></li><li><p>Input validation</p></li><li><p>Database security</p></li><li><p>Password protection</p></li><li><p>Session management</p></li><li><p>API security</p></li><li><p>Secure configuration</p></li><li><p>HTTPS</p></li></ul><blockquote><p>Never publish passwords, API keys, database credentials, private tokens, or other secrets in this repository or Wiki.</p></blockquote><hr><h1>📖 Documentation Standards</h1><p>Project documentation should normally include:</p><pre><code class="language-text">Overview
+Features
+Requirements
+Architecture
+Installation
+Configuration
+Database
+API
+Security
+Testing
+Deployment
+Troubleshooting
+Changelog
+</code></pre><p>This makes each project easier to understand, maintain, and extend.</p><hr><h1>🧪 Experiments</h1><p>This Wiki may also contain experimental projects, prototypes, UI concepts, API experiments, and development research.</p><p>Experimental work may change significantly before becoming a production project.</p><hr><h1>📌 Status</h1><p><strong>Repository:</strong> Active<br><strong>Documentation:</strong> Continuously improving<br><strong>Development:</strong> Ongoing</p><hr><h2>Build · Learn · Experiment · Improve</h2><p><strong>Mehedi364</strong></p></body></html><!--EndFragment-->
+</body>
+</html>
